@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Air Fighter Marketplace</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0b0f1a;
+    color: #ffffff;
+}
+
+header {
+    background: linear-gradient(90deg, #1a237e, #0d47a1);
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    margin-top: 8px;
+    opacity: 0.9;
+}
+
+.container {
+    padding: 40px 5%;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #12192c;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card h2 {
+    margin: 15px 0 5px;
+}
+
+.price {
+    color: #00e5ff;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.details {
+    font-size: 14px;
+    opacity: 0.85;
+    margin: 10px 0;
+}
+
+.actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.buy {
+    background: #00c853;
+    color: #000;
+}
+
+.sell {
+    background: #ff5252;
+    color: #000;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #0a0e18;
+    font-size: 13px;
+    opacity: 0.7;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Air Fighter Marketplace</h1>
+    <p>Buy & Sell Advanced Fighter Jets – Demo Platform</p>
+</header>
+
+<div class="container">
+    <div class="grid">
+
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/F-16_June_2008.jpg" alt="F-16">
+            <h2>F-16 Fighting Falcon</h2>
+            <div class="price">$18,500,000</div>
+            <div class="details">
+                Engine: Single<br>
+                Max Speed: Mach 2.0<br>
+                Condition: Excellent
+            </div>
+            <div class="actions">
+                <button class="buy">Buy</button>
+                <button class="sell">Sell</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/F-35A_flight_%28cropped%29.jpg" alt="F-35">
+            <h2>F-35 Lightning II</h2>
+            <div class="price">$82,000,000</div>
+            <div class="details">
+                Engine: Single<br>
+                Stealth: Yes<br>
+                Condition: New
+            </div>
+            <div class="actions">
+                <button class="buy">Buy</button>
+                <button class="sell">Sell</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/65/F-15E_Strike_Eagle.jpg" alt="F-15">
+            <h2>F-15 Eagle</h2>
+            <div class="price">$30,000,000</div>
+            <div class="details">
+                Engine: Twin<br>
+                Max Speed: Mach 2.5<br>
+                Condition: Very Good
+            </div>
+            <div class="actions">
+                <button class="buy">Buy</button>
+                <button class="sell">Sell</button>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    Demo only • No real transactions • Air Fighter Trading Concept
+</footer>
+
+<script>
+document.querySelectorAll('.buy').forEach(btn => {
+    btn.onclick = () => alert("Demo: Purchase request sent.");
+});
+
+document.querySelectorAll('.sell').forEach(btn => {
+    btn.onclick = () => alert("Demo: Sell request submitted.");
+});
+</script>
+
+</body>
+</html>
